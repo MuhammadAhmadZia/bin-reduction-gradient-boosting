@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+title: >-
+  Feature Bin Reduction in Gradient Boosting for Energy-Efficient
+  Drug-Review Rating Prediction in Biomedical E-Commerce
+message: >-
+  If you use this software, please cite the associated paper and this
+  repository.
+type: software
+authors:
+  - family-names: Zia
+    given-names: Muhammad Ahmad
+    affiliation: "Department of Computer Science & IT, The University of Lahore, Lahore, Pakistan"
+    email: muhammad.zia@cs.uol.edu.pk
+    website: "https://www.ahmadzia.com"
+  - family-names: Mahnoor
+    affiliation: "Department of Computer Science & IT, The University of Lahore, Lahore, Pakistan"
+  - family-names: Hussain
+    given-names: Ali
+    affiliation: "Department of Computer Science & IT, The University of Lahore, Lahore, Pakistan"
+  - family-names: Abual-Rub
+    given-names: Mohammed
+    affiliation: "Department of Management Information Systems, College of Business Administration, King Faisal University, Al-Ahsa, Saudi Arabia"
+  - family-names: Al-mousa
+    given-names: Najla Abdulaziz
+    affiliation: "Department of Management Information Systems, College of Business Administration, King Faisal University, Al-Ahsa, Saudi Arabia"
+  - family-names: Al-Shaikh Khalil
+    given-names: Ashraf
+    affiliation: "Deanship of E-learning and Information Technology, King Faisal University, Al-Ahsa, Saudi Arabia"
+repository-code: "https://github.com/MuhammadAhmadZia/bin-reduction-gradient-boosting"
+license: MIT
+keywords:
+  - green machine learning
+  - gradient boosting
+  - CatBoost
+  - LightGBM
+  - XGBoost
+  - feature bin reduction
+  - carbon footprint
+  - drug review prediction
+  - equivalence testing

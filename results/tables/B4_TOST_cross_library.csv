@@ -1,0 +1,7 @@
+dataset,comparison,mean_delta_R2,margin,TOST_p,equivalent
+Drugs.com,CatBoost_64 vs CatBoost,-4e-05,±0.01,5.58e-05,Yes
+Drugs.com,LightGBM_64 vs LightGBM,0.0024,±0.01,1.18e-03,Yes
+Drugs.com,XGBoost_64 vs XGBoost,0.00172,±0.01,4.36e-04,Yes
+WebMD,CatBoost_64 vs CatBoost,0.00067,±0.01,2.00e-04,Yes
+WebMD,LightGBM_64 vs LightGBM,0.00374,±0.01,6.72e-04,Yes
+WebMD,XGBoost_64 vs XGBoost,0.00278,±0.01,6.10e-04,Yes
